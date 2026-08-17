@@ -25,6 +25,7 @@ let package = Package(
             exclude: [
                 "doc",
                 "m4",
+                "examples",
                 "src/serial_win32.c"
             ],
             publicHeadersPath: "include",
