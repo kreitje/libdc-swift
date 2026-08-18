@@ -122,6 +122,7 @@ import LibDCBridge
         ComputerModel(name: "Cressi Cartesio", family: .cressiGoa, modelID: 1),
         ComputerModel(name: "Cressi Leonardo 2.0", family: .cressiGoa, modelID: 3),
         ComputerModel(name: "Cressi Donatello", family: .cressiGoa, modelID: 4),
+        ComputerModel(name: "Cressi Davinci", family: .cressiDavinci, modelID: 0),
         
         // Dive System / Ratio computers
         ComputerModel(name: "DiveSystem iDive Easy", family: .diveSystem, modelID: 0x09),
@@ -157,6 +158,7 @@ import LibDCBridge
         case mcleanExtreme
         case divesoftFreedom
         case cressiGoa
+        case cressiDavinci
         case diveSystem
         case seacScreen
         case halcyonSymbios
@@ -177,6 +179,7 @@ import LibDCBridge
             case .mcleanExtreme: return DC_FAMILY_MCLEAN_EXTREME
             case .divesoftFreedom: return DC_FAMILY_DIVESOFT_FREEDOM
             case .cressiGoa: return DC_FAMILY_CRESSI_GOA
+            case .cressiDavinci: return DC_FAMILY_CRESSI_DAVINCI
             case .diveSystem: return DC_FAMILY_DIVESYSTEM_IDIVE
             case .seacScreen: return DC_FAMILY_SEAC_SCREEN
             case .halcyonSymbios: return DC_FAMILY_HALCYON_SYMBIOS
@@ -199,6 +202,7 @@ import LibDCBridge
             case DC_FAMILY_MCLEAN_EXTREME: self = .mcleanExtreme
             case DC_FAMILY_DIVESOFT_FREEDOM: self = .divesoftFreedom
             case DC_FAMILY_CRESSI_GOA: self = .cressiGoa
+            case DC_FAMILY_CRESSI_DAVINCI: self = .cressiDavinci
             case DC_FAMILY_DIVESYSTEM_IDIVE: self = .diveSystem
             case DC_FAMILY_SEAC_SCREEN: self = .seacScreen
             case DC_FAMILY_HALCYON_SYMBIOS: self = .halcyonSymbios
@@ -221,7 +225,8 @@ import LibDCBridge
         CBUUID(string: "1aa44039-1667-4b29-87cc-dfecaaf31d97"), // Shearwater Perdix 3
         CBUUID(string: "0000fcef-0000-1000-8000-00805f9b34fb"), // Divesoft Freedom
         CBUUID(string: "00000001-8c3b-4f2c-a59e-8c08224f3253"), // Halcyon Symbios
-        CBUUID(string: "84968ffe-d26d-478a-b953-5010bcf58bca")  // Seac Screen
+        CBUUID(string: "84968ffe-d26d-478a-b953-5010bcf58bca"), // Seac Screen
+        CBUUID(string: "03d97288-001f-11ee-be56-0242ac120002")  // Cressi Davinci
     ]
     
     public static func getKnownServiceUUIDs() -> [CBUUID] {
