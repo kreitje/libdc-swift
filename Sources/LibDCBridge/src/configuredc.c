@@ -532,6 +532,7 @@ static const struct name_pattern name_patterns[] = {
     // Cressi dive computers - use prefix matching
     { "CARESIO_", "Cressi", "Cartesio", MATCH_PREFIX },
     { "GOA_", "Cressi", "Goa", MATCH_PREFIX },
+    { "DAV", "Cressi", "Davinci", MATCH_PREFIX },
     { "Leonardo", "Cressi", "Leonardo 2.0", MATCH_CONTAINS },
     { "Donatello", "Cressi", "Donatello", MATCH_CONTAINS },
     { "Michelangelo", "Cressi", "Michelangelo", MATCH_CONTAINS },
